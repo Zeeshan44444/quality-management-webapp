@@ -1,0 +1,21 @@
+UPLOAD THESE FILES/FOLDERS TO GITHUB
+
+Root files:
+1. package.json
+2. server.js
+3. sonar-project.properties
+4. README.md
+5. .gitignore
+
+Folders:
+6. src/
+7. tests/
+8. .github/workflows/sonarcloud.yml
+
+Important:
+- Do not upload the ZIP file itself to GitHub.
+- Extract the ZIP.
+- Open the extracted folder.
+- Select all root files and folders listed above.
+- Drag them into GitHub upload page.
+- Commit changes.

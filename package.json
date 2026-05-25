@@ -1,11 +1,11 @@
 {
-  "name": "student-service-request-webapp",
+  "name": "quality-management-webapp",
   "version": "1.0.0",
-  "description": "Online Student Service Request Web Application for Assessment Item 3 Quality Management and SonarCloud analysis.",
-  "main": "src/server.js",
+  "description": "Online Student Service Request Web Application aligned with the Assessment 3 Quality Management Report and SonarCloud analysis requirements.",
+  "main": "server.js",
   "scripts": {
-    "start": "node src/server.js",
-    "dev": "node src/server.js",
+    "start": "node server.js",
+    "dev": "node server.js",
     "test": "jest --coverage --runInBand",
     "test:watch": "jest --watch",
     "lint": "eslint ."
